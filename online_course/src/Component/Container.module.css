@@ -1,0 +1,33 @@
+.container {
+  width: 100%;
+  padding-inline: 2px;   /* ขอบจอมือถือ */
+  margin-inline: auto;    /* จัดกึ่งกลางเมื่อจอกว้างกว่า max-width */
+  background-color: oklch(1 0 0);
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding-inline: 24px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-inline: 32px;
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding-inline: 40px;
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1200px;
+    padding-inline: 48px;
+  }
+}

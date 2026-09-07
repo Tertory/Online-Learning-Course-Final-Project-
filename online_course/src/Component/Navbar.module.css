@@ -1,0 +1,35 @@
+.navcontainer{
+    padding-block: 10px;
+    padding-inline: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 12px;;
+    margin-top: 1em;
+}
+
+.navright{
+    display: flex;
+    gap: 10px;
+}
+
+.hamburger{
+    color: #9da3af;
+    stroke-width: 0.1em;
+}
+
+.logoimg{
+    width: 100px;
+    height: auto;
+    
+}
+
+.icSearch{
+    font-size: 1em;
+    stroke-width: 0.1em;
+}
+
+.icCart{
+    color: #9da3af;
+    stroke-width: 1em;
+}

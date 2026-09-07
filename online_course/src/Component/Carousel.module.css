@@ -1,0 +1,9 @@
+.Carousel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 12px;
+}
+.Carousel > * {
+  scroll-snap-align: start;
+}
